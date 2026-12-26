@@ -16,7 +16,7 @@ pub fn view_footer() -> Element(msg) {
         ]),
         html.p([attribute.class("footer-tagline")], [
           html.text(
-            "Beginner friendly language with inferred typing and no memory managing. Use high level programming for lower level jobs.",
+            "Beginner friendly language with inferred typing and no memory managing. Use high level programming for lower level jobs. Currently under a rewrite!",
           ),
         ]),
       ]),
